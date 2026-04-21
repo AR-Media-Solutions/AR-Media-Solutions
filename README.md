@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="YOUR_LOGO_LINK_HERE" width="150"/>
+  <img src="https://github.com/AR-Media-Solutions/AR-Media-Solutions/blob/main/AR%20Media%20Logo%20(2).png" width="150"/>
 </p>
 
 ---
